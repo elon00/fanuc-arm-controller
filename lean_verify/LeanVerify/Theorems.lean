@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms fanuc_arm_controller_reentrancy_blocked
+#print axioms fanuc_arm_controller_underpaid_rejected
+#print axioms fanuc_arm_controller_zero_owner_rejected
+#print axioms fanuc_arm_controller_mint_preserves_cap
+#print axioms fanuc_arm_controller_mint_conserves_supply_diff
+end LeanVerify
